@@ -1,0 +1,330 @@
+body{
+
+    background-color: rgb(231, 231, 231);
+    display: flex;
+    margin: 0px;
+    flex-direction: column;
+
+}
+
+.inicio{
+    background-color: rgb(164, 68, 253);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.menu{
+color:antiquewhite;
+font-size: 18px;
+
+}
+
+.propio{
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 18px;
+    padding: 10px;
+}
+
+.articulo{
+    display: flex;
+    flex-direction: row;
+    padding: 30px;
+    flex-wrap: wrap;
+    gap: 25px;
+    width: auto;
+   
+}
+
+.contenido{
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(255, 255, 255);
+}
+
+.descripcion{
+    display: flex;
+    flex-direction: column;
+}
+
+.estrella{
+    color:gold;
+    font-size: 35px;
+}
+
+.vendas{
+    font-size: 14px ;
+}
+
+.descrip{
+    font-size: 30px;
+    font-weight: lighter;
+    color:black;
+}
+
+.meses{
+    color:rgb(0, 177, 88);
+    font-size: 25px;
+}
+
+.dia{
+    align-items: center;
+    display: flex;
+    color:rgb(0, 177, 88);
+    background-color:rgb(194, 255, 224);
+    font-size: 25px;
+}
+
+.image{
+    display: flex;
+    background-color: rgb(221, 221, 221);
+    align-items: center;
+    justify-content: center;
+    padding: 5px;
+}
+
+.articulos{
+    display: flex;
+    flex-direction: row;
+}
+
+.ima{
+    display: flex;
+    flex-direction: row;
+    background-color: rgb(255, 255, 255);
+}
+
+a:hover{
+    color:black;
+    text-decoration: none;
+}
+
+a{
+    color:black;
+}
+
+.xbox{
+    display:flex;
+    padding: 30px;
+    background-color: rgba(36, 214, 0, 0.815);
+    color:rgb(255, 255, 255)
+}
+
+.oferta{
+
+    font-size: 45px;
+     text-decoration: line-through;
+}
+
+.ajuste{
+
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    align-items: center;
+    flex-direction: row;
+    
+}
+
+.precio{
+
+    font-size: 60px ;
+}
+
+.ajustes{
+     color:rgb(0, 177, 88);
+      background-color:rgb(194, 255, 224);
+      font-size: 30px;
+}
+
+.realizar{
+    display:flex;
+    flex-direction: column;
+    width: 27%;
+    background-color: rgb(255, 255, 255);
+    padding: 10px;
+}
+
+.llegada{
+
+     color:rgb(0, 177, 88);
+}
+
+.detalles{
+
+    color:rgb(31, 173, 255);
+}
+
+.retira{
+    
+    color:rgb(0, 177, 88);
+}
+
+.mapa{
+
+     color:rgb(31, 173, 255);
+}
+
+.unidad{
+
+    font-weight: bolder;
+}
+
+.disponible{
+
+    color:grey;
+}
+
+.cantidad{
+
+    background-color: rgb(221, 221, 221);
+}
+
+.botones{
+
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    flex-wrap: wrap;
+    gap: 10px;
+    width: 100%;
+}
+
+.compra{
+    color:rgb(255, 255, 255);
+    font-size: 15px;
+    background-color: rgb(37, 95, 255);
+    align-items: center;
+    width: 80%;
+    height: 40px;
+    border-radius: 10px;
+    font-weight: bolder;
+}
+
+.agregar{
+    font-size: 15px;
+    font-weight: bolder;
+    color:rgb(0, 110, 255);
+    background-color: rgb(180, 204, 255);
+    align-items: center;
+    width: 80%;
+    height: 40px;
+    border-radius: 10px;
+}
+
+.oficial{
+    color:rgb(0, 102, 255);
+}
+
+.logo{
+    display: flex;
+    flex-direction: row;
+}
+
+.mejor_precio{
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(240, 240, 240);
+}
+
+.ajustess{
+    color:rgb(0, 177, 88);
+}
+
+.mesess{
+    color:rgb(0, 177, 88);
+}
+
+.dias{
+    color:rgb(0, 177, 88);
+}
+
+.ofertass{
+    text-decoration: line-through;
+}
+
+.circulo{
+    height: 15px;
+    width: 15px;
+    border-radius: 200px;
+    /* background-color: rgb(33, 122, 255); */
+}
+
+.opcion{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 165px;
+}
+
+.ofertasss{
+    font-size: 35px;
+     text-decoration: line-through;
+}
+
+.precioss{
+    font-size: 45px;
+}
+
+.ajustesss{
+    font-size: 30px;
+    color:rgb(0, 177, 88);
+    background-color:rgb(194, 255, 224);
+}
+
+.circulo2{
+    height: 15px;
+    width: 15px;
+    border-radius: 200px;
+    background-color: rgb(53, 181, 255);
+
+}
+
+.opcionn{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 215px;
+
+}
+
+.circulo3{
+    display: flex;
+    height: 22px;
+    width: 22px;
+    border-radius: 200px;
+    background-color: rgb(185, 185, 185);
+    align-items: center;
+    justify-content: center;
+}
+
+.negritas{
+    font-weight: bolder;
+}
+
+.veri{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.texto_xbox{
+    font-size: 30px;
+}
+
+.puntuacion{
+    font-size: 30px;
+}
+
+.vendas{
+    font-size: 20px;
+}
+
+.aline{
+    display: flex; 
+    flex-direction: column;
+    flex-wrap: wrap;
+    gap: 10px;
+}

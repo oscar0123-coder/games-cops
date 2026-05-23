@@ -1,0 +1,333 @@
+body{
+    display: flex;
+    flex-direction: column;
+    margin: 0px;
+    background-color: rgb(231, 231, 231);
+}
+
+.volver{
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    background-image: url(Imagenes/fondo.avif);
+    border: none;
+    font-size: 17px;
+    padding: 5px;
+    border-radius: 200px;
+}
+
+.perfil{
+    display:flex;
+    width: 100%;
+    height: 30%;
+    flex-direction: column;
+    background-image: url(Imagenes/fondo.avif);
+    background-size: cover;        /* Escala la imagen para cubrir todo el fondo sin deformarla */
+    background-position: center;   /* Centra la imagen horizontal y verticalmente */
+    min-height: 100vh;             /* Asegura que el fondo cubra al menos el 100% de la altura de la pantalla */
+    margin: 0;       
+}
+
+h1{
+    font-size: 60px;
+}
+
+.menu{
+    display:flex;
+    flex-direction: column;
+    height: 100%;
+    width: 97%;
+    padding: 20px;
+    flex-wrap: wrap;
+    gap: 15px;
+    background-color: rgb(255, 255, 255);
+}
+
+.inicio{
+    display:flex;
+    flex-direction: row;
+    width: 98%;
+    border-radius: 100px;
+    padding: 5px;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+}
+
+.informacion{
+    display:flex;
+    flex-direction: row;
+    width: 98%;
+    border-radius: 100px;
+    padding: 5px;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+}
+
+.cambiar{
+    display:flex;
+    flex-direction: row;
+    width: 98%;
+    border-radius: 100px;
+    padding: 5px;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+}
+
+.cupones{
+    display:flex;
+    flex-direction: row;
+    width: 98%;
+    border-radius: 100px;
+    padding: 5px;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+}
+
+.ayuda{
+    display:flex;
+    flex-direction: row;
+    width: 98%;
+    border-radius: 100px;
+    padding: 5px;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+}
+
+.historial{
+    display:flex;
+    flex-direction: row;
+    width: 98%;
+    border-radius: 100px;
+    padding: 5px;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+}
+
+.vender{
+    display:flex;
+    flex-direction: row;
+    width: 98%;
+    border-radius: 100px;
+    padding: 5px;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+}
+
+.reporte{
+    display:flex;
+    flex-direction: row;
+    width: 98%;
+    border-radius: 100px;
+    padding: 5px;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+}
+
+.ajustes{
+    display:flex;
+    flex-direction: row;
+    width: 98%;
+    border-radius: 100px;
+    padding: 5px;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+}
+
+.cerrar{
+    display:flex;
+    flex-direction: row;
+    width: 98%;
+    border-radius: 100px;
+    padding: 5px;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+}
+
+.salir{
+    display:flex;
+    flex-direction: row;
+    width: 98%;
+    border-radius: 100px;
+    padding: 5px;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+}
+
+.regresar{
+    display: flex;
+
+}
+
+.foto{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 100%;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+h3{
+    color:black;
+}
+
+.inicios{
+   text-decoration: none;
+}
+
+.inicios:hover {
+    background-image: url(Imagenes/fondo.avif);
+    background-size:cover;
+    background-position: center;
+    min-height: 10vh;
+    margin: 0;
+    border-radius: 100px;      
+}
+
+.informacionn:hover {
+    background-image: url(Imagenes/fondo.avif);
+    background-size:cover;
+    background-position: center;
+    min-height: 10vh;
+    margin: 0;
+    border-radius: 100px;
+}
+
+.cambiarr:hover{
+    background-image: url(Imagenes/fondo.avif);
+    background-size:cover;
+    background-position: center;
+    min-height: 10vh;
+    margin: 0;
+    border-radius: 100px;
+}
+
+.cuponess:hover{
+    background-image: url(Imagenes/fondo.avif);
+    background-size:cover;
+    background-position: center;
+    min-height: 10vh;
+    margin: 0;
+    border-radius: 100px;
+}
+
+.ayudas:hover{
+    background-image: url(Imagenes/fondo.avif);
+    background-size:cover;
+    background-position: center;
+    min-height: 10vh;
+    margin: 0;
+    border-radius: 100px;
+}
+
+.historiall:hover{
+    background-image: url(Imagenes/fondo.avif);
+    background-size:cover;
+    background-position: center;
+    min-height: 10vh;
+    margin: 0;
+    border-radius: 100px;
+}
+
+.venderr:hover{
+    background-image: url(Imagenes/fondo.avif);
+    background-size:cover;
+    background-position: center;
+    min-height: 10vh;
+    margin: 0;
+    border-radius: 100px;
+}
+
+.reportes:hover{
+    background-image: url(Imagenes/fondo.avif);
+    background-size:cover;
+    background-position: center;
+    min-height: 10vh;
+    margin: 0;
+    border-radius: 100px;
+}
+
+.ajustess:hover{
+    background-image: url(Imagenes/fondo.avif);
+    background-size:cover;
+    background-position: center;
+    min-height: 10vh;
+    margin: 0;
+    border-radius: 100px;
+}
+
+.cerrarr:hover{
+    background-image: url(Imagenes/fondo.avif);
+    background-size:cover;
+    background-position: center;
+    min-height: 10vh;
+    margin: 0;
+    border-radius: 100px;
+}
+
+.salirr:hover{
+    background-image: url(Imagenes/fondo.avif);
+    background-size:cover;
+    background-position: center;
+    min-height: 10vh;
+    margin: 0;
+    border-radius: 100px;
+}
+
+.informacionn{
+    text-decoration: none;
+}
+
+.cambiarr{
+    text-decoration: none;
+}
+
+.cuponess{
+    text-decoration: none;
+}
+
+.ayudas{
+    text-decoration: none;
+}
+
+.historiall{
+    text-decoration: none;
+}
+
+.venderr{
+    text-decoration: none;
+}
+
+.reportes{
+    text-decoration: none;
+}
+
+.ajustess{
+    text-decoration: none;
+}
+
+.cerrarr{
+    text-decoration: none;
+}
+
+.salirr{
+    text-decoration: none;
+}
+
+.volver:hover{
+    background-color: rgb(127, 204, 255);
+    background-image: none;
+}

@@ -1,0 +1,151 @@
+body{
+
+    background-color: rgb(231, 231, 231);
+    display: flex;
+    margin: 0px;
+    flex-direction: column;
+
+}
+
+.inicio{
+    background-color: rgb(164, 68, 253);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.menu{
+color:antiquewhite;
+font-size: 18px;
+
+}
+
+.propio{
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 18px;
+    padding: 10px;
+}
+
+.nintendo{
+    display:flex;
+    padding: 30px;
+    background-color: red;
+    color:rgb(255, 255, 255);
+}
+
+.articulo{
+    display: flex;
+    flex-direction: row;
+    padding: 30px;
+    flex-wrap: wrap;
+    gap: 25px;
+   
+}
+
+.contenido{
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(255, 255, 255);
+}
+
+.descripcion{
+    display: flex;
+    flex-direction: column;
+}
+
+.estrella{
+    color:gold;
+}
+
+.vendas{
+    font-size: 14px ;
+}
+
+.descrip{
+    font-size: 15px;
+}
+
+.meses{
+    color:rgb(0, 177, 88);
+}
+
+.dia{
+    align-items: center;
+    display: flex;
+    color:rgb(0, 177, 88);
+    background-color:rgb(194, 255, 224)
+}
+
+.image{
+    display: flex;
+    background-color: rgb(221, 221, 221);
+    align-items: center;
+    justify-content: center;
+    padding: 5px;
+}
+
+.articulos{
+    display: flex;
+    flex-direction: row;
+}
+
+.ima{
+    display: flex;
+    flex-direction: column;
+}
+
+a:hover{
+    color:black;
+    text-decoration: none;
+}
+
+a{
+    color:black;
+}
+
+.vendido{
+    display:flex;
+    background-color: rgb(3, 199, 3);
+    color:rgb(255, 255, 255);
+    padding: 30PX;
+}
+
+.calificacion{
+    display: flex;
+    padding: 30px;
+    background-color: gold;
+    color:rgb(255, 255, 255)
+}
+
+.oferta{
+    text-decoration: line-through;
+}
+
+.ajuste{
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.ajustes{
+     color:rgb(0, 177, 88);
+      background-color:rgb(194, 255, 224);
+}
+
+.xbox{
+    display:flex;
+    padding: 30px;
+    background-color: rgba(36, 214, 0, 0.815);
+    color:rgb(255, 255, 255)
+}
+
+.playstation{
+    display:flex;
+    padding: 30px;
+    background-color: blue;
+    color:rgb(255, 255, 255);
+}
